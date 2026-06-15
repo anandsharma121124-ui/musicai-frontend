@@ -1,12 +1,11 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import { useAuth } from './context/AuthContext';
-import MainLayout from './layouts/MainLayout';
+import { useAuth } from '../context/AuthContext';
+import MainLayout from '../layouts/MainLayout';
 
-// Pages
-import LoginPage from './pages/LoginPage';
-import RegisterPage from './pages/LoginRegister';
-import DashboardPage from './pages/DashboardPage';
-import SearchPage from './pages/SearchPage';
+import LoginPage from '../pages/LoginPage';
+import RegisterPage from '../pages/LoginRegister';
+import DashboardPage from '../pages/DashboardPage';
+import SearchPage from '../pages/SearchPage';
 
 const PrivateRoute = ({ children }) => {
   const { isAuthenticated, loading } = useAuth();
